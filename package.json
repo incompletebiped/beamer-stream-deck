@@ -1,0 +1,30 @@
+{
+  "name": "beamer-stream-deck",
+  "version": "0.1.0",
+  "description": "Stream Deck buttons for Beamer: pause crossing, and an escape hatch that brings input home.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -c -w --watch.onEnd=\"streamdeck restart com.incompletebiped.beamer\"",
+    "validate": "streamdeck validate com.incompletebiped.beamer.sdPlugin",
+    "pack": "npm run build && streamdeck pack com.incompletebiped.beamer.sdPlugin --output dist --force",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "incompletebiped",
+  "license": "MIT",
+  "dependencies": {
+    "@elgato/streamdeck": "^3.0.3"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.10.3",
+    "@rollup/plugin-commonjs": "^29.0.3",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-terser": "^1.0.1",
+    "@rollup/plugin-typescript": "^12.3.0",
+    "@types/node": "~24.1.0",
+    "rollup": "^4.64.12",
+    "tslib": "^2.8.1",
+    "typescript": "~5.9.0"
+  }
+}

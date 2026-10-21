@@ -1,0 +1,65 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"Name": "Beamer",
+	"Version": "0.1.0.0",
+	"Author": "incompletebiped",
+	"Description": "Buttons for Beamer: pause crossing, and an escape hatch that brings this machine's keyboard and mouse home.",
+	"UUID": "com.incompletebiped.beamer",
+	"Category": "Beamer",
+	"CategoryIcon": "imgs/plugin/category",
+	"Icon": "imgs/plugin/marketplace",
+	"CodePath": "bin/plugin.js",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "24"
+	},
+	"Actions": [
+		{
+			"Name": "Pause crossing",
+			"UUID": "com.incompletebiped.beamer.pause-crossing",
+			"Icon": "imgs/actions/pause/icon",
+			"Tooltip": "Pauses or resumes crossing at this machine's edges. The key shows which.",
+			"Controllers": [
+				"Keypad"
+			],
+			"DisableAutomaticStates": true,
+			"States": [
+				{
+					"Name": "Crossing on",
+					"Image": "imgs/actions/pause/on",
+					"TitleAlignment": "bottom"
+				},
+				{
+					"Name": "Paused",
+					"Image": "imgs/actions/pause/paused",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Come home",
+			"UUID": "com.incompletebiped.beamer.come-home",
+			"Icon": "imgs/actions/home/icon",
+			"Tooltip": "Escape hatch: brings this machine's keyboard and mouse back and centres the pointer on the main display.",
+			"PropertyInspectorPath": "ui/come-home.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/home/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		}
+	]
+}
