@@ -1,5 +1,7 @@
 # Beamer for Stream Deck
 
+![Beamer for Stream Deck: unofficial buttons to pause crossing and come home](docs/media/cover.png)
+
 Stream Deck buttons for [Beamer](https://github.com/kalkman-code/beamer), the keyboard-and-mouse
 sharing app.
 
